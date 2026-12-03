@@ -428,9 +428,36 @@ const setupConsultationForm = () => {
     // Open WhatsApp synchronously inside the user gesture so Safari/iOS never blocks it
     window.open(waUrl, '_blank', 'noopener,noreferrer');
 
-    // Silent email delivery via Web3Forms with keepalive so it completes reliably
+    // Deliver via Vercel Serverless + Resend (/api/contact), with automatic fallback to Web3Forms
     let emailDelivered = false;
-    if (SITE_CONFIG.web3formsAccessKey) {
+    const contactPayload = {
+      name: fullName,
+      phone,
+      email,
+      service,
+      format,
+      message: details
+    };
+
+    try {
+      const apiRes = await fetch('/api/contact', {
+        method: 'POST',
+        keepalive: true,
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify(contactPayload)
+      });
+      if (apiRes.ok) {
+        const apiJson = await apiRes.json();
+        emailDelivered = Boolean(apiJson.ok);
+      }
+    } catch {
+      emailDelivered = false;
+    }
+
+    if (!emailDelivered && SITE_CONFIG.web3formsAccessKey) {
       try {
         const payload = {
           access_key: SITE_CONFIG.web3formsAccessKey,
