@@ -5,7 +5,7 @@ import {
   GRADUATION_GALLERY,
   ACADEMY_BRANCHES,
   UI_TRANSLATIONS
-} from './site-data.js';
+} from './site-data.js?v=20261203-2';
 
 const LANG_STORAGE_KEY = 'samra_lang';
 
@@ -432,6 +432,20 @@ const setupConsultationForm = () => {
     let emailDelivered = false;
     if (SITE_CONFIG.web3formsAccessKey) {
       try {
+        const payload = {
+          access_key: SITE_CONFIG.web3formsAccessKey,
+          subject: `طلب استشارة / تدريب جديد - ${fullName}`,
+          from_name: 'ahmedsamra.com',
+          name: fullName,
+          phone,
+          service,
+          format,
+          message: details
+        };
+        if (email) {
+          payload.email = email;
+          payload.replyto = email;
+        }
         const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           keepalive: true,
@@ -439,18 +453,7 @@ const setupConsultationForm = () => {
             'Content-Type': 'application/json',
             Accept: 'application/json'
           },
-          body: JSON.stringify({
-            access_key: SITE_CONFIG.web3formsAccessKey,
-            subject: `طلب استشارة / تدريب جديد - ${fullName}`,
-            from_name: 'ahmedsamra.com',
-            replyto: email || undefined,
-            name: fullName,
-            phone,
-            email: email || 'Not provided',
-            service,
-            format,
-            message: details
-          })
+          body: JSON.stringify(payload)
         });
         const json = await res.json();
         emailDelivered = Boolean(json.success);
