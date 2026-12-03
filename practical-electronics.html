@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="page-title-ar" content="كورس الإلكترونيات العملية – Practical Electronics | المهندس أحمد سمرة">
+  <meta name="page-title-en" content="Practical Electronics Course | Eng. Ahmed Samra">
+  <title>كورس الإلكترونيات العملية – Practical Electronics | المهندس أحمد سمرة</title>
+  <meta name="description" content="تعلم الإلكترونيات العملية من الصفر للاحتراف مع المهندس أحمد سمرة (أحمد سمره): شرح المقاومات، الدايود، الزينر دايود، الترانزستور، Op-Amp، آيسي 555، وتنفيذ مشروعات Smart Home وPCB مع 9 فيديوهات شرح عملي.">
+  <meta name="keywords" content="كورس الإلكترونيات, كورس الالكترونيات العملية, أحمد سمرة, احمد سمره, مهندس أحمد سمرة, مهندس احمد سموه, قانون أوم, الترانزستور, الدايود, Smart Home, PCB, Practical Electronics Course">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ahmedsamra.com/practical-electronics.html">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ahmedsamra.com/practical-electronics.html">
+  <meta property="og:title" content="كورس الإلكترونيات العملية | المهندس أحمد سمرة">
+  <meta property="og:description" content="مكتبة فيديوهات ومنهج كورس الإلكترونيات العملية مع المهندس أحمد سمرة — من الأساسيات وحتى تصميم الـ PCB و Smart Home.">
+  <meta property="og:image" content="https://ahmedsamra.com/assets/images/samra-lab-1280.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Course",
+        "name": "كورس الإلكترونيات العملية – Practical Electronics Course",
+        "description": "كورس عملي متكامل لتعلم الإلكترونيات من الصفر وحتى الاحتراف مع المهندس أحمد سمرة: تحليل الدوائر، القياسات، اللحام، تصميم PCB، وتطبيقات Smart Home.",
+        "provider": {
+          "@type": "Person",
+          "name": "المهندس أحمد سمرة",
+          "url": "https://ahmedsamra.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://ahmedsamra.com/" },
+          { "@type": "ListItem", "position": 2, "name": "كورس الإلكترونيات العملية", "item": "https://ahmedsamra.com/practical-electronics.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">
+    <span data-lang="ar">انتقل إلى المحتوى</span>
+    <span data-lang="en">Skip to content</span>
+  </a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span>
+          <span data-lang="ar">المهندس أحمد سمرة</span>
+          <span data-lang="en">Eng. Ahmed Samra</span>
+          <span class="brand-sub">ahmedsamra.com</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main Navigation">
+        <a href="index.html"><span data-lang="ar">الرئيسية</span><span data-lang="en">Home</span></a>
+        <a href="practical-electronics.html" aria-current="page"><span data-lang="ar">كورس الإلكترونيات</span><span data-lang="en">Electronics</span></a>
+        <a href="mobile-maintenance.html"><span data-lang="ar">صيانة الموبايل</span><span data-lang="en">Mobile Repair</span></a>
+        <a href="kids-programming.html"><span data-lang="ar">المخترع الصغير</span><span data-lang="en">Kids & Robotics</span></a>
+        <a href="index.html#graduate-testimonials"><span data-lang="ar">آراء الخريجين</span><span data-lang="en">Testimonials</span></a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-btn" data-lang-toggle>EN</button>
+        <a class="btn btn--gold btn--sm header-cta" href="index.html#contact">
+          <span data-lang="ar">احجز الكورس</span>
+          <span data-lang="en">Enroll Now</span>
+        </a>
+        <button type="button" id="mobile-menu-btn" class="menu-toggle" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html"><span data-lang="ar">الرئيسية</span><span data-lang="en">Home</span></a>
+          <span aria-hidden="true">/</span>
+          <span><span data-lang="ar">كورس الإلكترونيات العملية</span><span data-lang="en">Practical Electronics Course</span></span>
+        </nav>
+
+        <span class="eyebrow">
+          <span data-lang="ar">منهج المهندس أحمد سمرة — من الصفر للاحتراف</span>
+          <span data-lang="en">Eng. Ahmed Samra Curriculum — Zero to Pro</span>
+        </span>
+        <h1 class="hero-title">
+          <span data-lang="ar">كورس <span class="accent-gold">الإلكترونيات العملية</span> – Practical Electronics</span>
+          <span data-lang="en"><span class="accent-gold">Practical Electronics</span> Course</span>
+        </h1>
+        <p class="hero-desc">
+          <span data-lang="ar">منهج متطور يبدأ بفهم الدائرة الإلكترونية عملياً من أول محاضرة ثم ربطها بالمعادلات العلمية — يؤهلك لقراءة وتحليل المخططات، اللحام، تصميم الـ PCB، وتنفيذ أنظمة Smart Home بنفسك.</span>
+          <span data-lang="en">A hands-on methodology that starts with live circuit building from Day 1 before connecting engineering equations — enabling schematic analysis, soldering, PCB design, and Smart Home automation.</span>
+        </p>
+
+        <div class="hero-actions" style="margin-bottom:0;">
+          <a class="btn btn--gold" href="index.html#contact">
+            <span data-lang="ar">احجز مكانك أو اطلب استشارة</span>
+            <span data-lang="en">Book Your Seat / Consult</span>
+          </a>
+          <a class="btn btn--outline" href="#electronics-videos">
+            <span data-lang="ar">شاهد مكتبة الـ 9 فيديوهات</span>
+            <span data-lang="en">Watch All 9 Video Lessons</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curriculum Overview -->
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card">
+          <h2 class="card-title">
+            <span data-lang="ar">ماذا ستتعلم في كورس الإلكترونيات؟</span>
+            <span data-lang="en">What You Will Master</span>
+          </h2>
+          <ul class="check-list" data-lang="ar">
+            <li>فهم العناصر الإلكترونية عملياً: المقاومة، المكثف، الملف، الدايود، الزينر دايود، والترانزستور.</li>
+            <li>قراءة وتحليل الدوائر الإلكترونية والمخططات الهندسية بدقة.</li>
+            <li>تنفيذ دوائر عملية من أول محاضرة باستخدام أجهزة القياس (الأفوميتر والأوسيلوسكوب).</li>
+            <li>التدريب على اللحام باستخدام الكاوية والـ Hot Air.</li>
+            <li>تصميم وتنفيذ الدوائر المطبوعة (PCB) وتحويل الأفكار لمشروعات فعلية.</li>
+            <li>بناء تطبيقات عملية في أنظمة المنازل الذكية Smart Home والأنظمة المدمجة.</li>
+          </ul>
+          <ul class="check-list" data-lang="en">
+            <li>Practical mastery of components: Resistors, Capacitors, Coils, Diodes, Zeners & Transistors.</li>
+            <li>Accurate reading and troubleshooting of real electronic schematics.</li>
+            <li>Building live circuits from Lesson 1 using Multimeters and Oscilloscopes.</li>
+            <li>Precision soldering with Iron and Hot Air stations.</li>
+            <li>Printed Circuit Board (PCB) layout and fabrication.</li>
+            <li>Real Smart Home automation & microcontroller interfacing projects.</li>
+          </ul>
+        </article>
+
+        <article class="card card--cyan">
+          <h2 class="card-title">
+            <span data-lang="ar">الكورس مناسب لمين؟</span>
+            <span data-lang="en">Who Is This Program For?</span>
+          </h2>
+          <ul class="check-list" data-lang="ar">
+            <li>المبتدئون الراغبون في تعلم الإلكترونيات من الصفر بدون خبرة مسبقة.</li>
+            <li>طلبة وخريجو كليات الهندسة والمعاهد الفنية الباحثون عن الجانب العملي الحقيقي.</li>
+            <li>فنيو الصيانة والهواة الراغبون في فهم سبب العطل وليس مجرد تغيير القطع.</li>
+            <li>المهتمون بمجالات الـ Embedded Systems والـ Smart Home وتصميم الدوائر.</li>
+          </ul>
+          <ul class="check-list" data-lang="en">
+            <li>Beginners starting from scratch with zero prior electronics background.</li>
+            <li>Engineering students & graduates seeking real hands-on lab mastery.</li>
+            <li>Repair technicians aiming to master root-cause fault analysis.</li>
+            <li>Makers interested in Embedded Systems, Smart Home, and circuit prototyping.</li>
+          </ul>
+          <div class="vision-box">
+            <span style="font-size:0.93rem;">
+              <span data-lang="ar">المحاضر: <strong>المهندس أحمد سمرة</strong> — خبرة تتجاوز 15 عاماً في التدريب العملي والمشروعات الهندسية.</span>
+              <span data-lang="en">Lead Instructor: <strong>Eng. Ahmed Samra</strong> — 15+ years of practical training & engineering experience.</span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ALL 9 PRACTICAL ELECTRONICS VIDEOS -->
+    <section id="electronics-videos" class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow--cyan">
+            <span data-lang="ar">مكتبة شروحات الإلكترونيات الرسمية — YouTube</span>
+            <span data-lang="en">Official Electronics Video Library</span>
+          </span>
+          <h2 class="section-title">
+            <span data-lang="ar">شروحات الإلكترونيات العملية (<span class="accent-gold">9 فيديوهات</span>)</span>
+            <span data-lang="en">Practical Electronics Lessons (<span class="accent-gold">9 Videos</span>)</span>
+          </h2>
+          <p class="section-lead">
+            <span data-lang="ar">اضغط على أي درس لتشغيل الفيديو مباشرة من القناة الرسمية للمهندس أحمد سمرة بجودة عالية.</span>
+            <span data-lang="en">Click any lesson card below to watch directly from Eng. Ahmed Samra’s official YouTube channel.</span>
+          </p>
+        </div>
+
+        <div class="video-grid" data-video-grid="electronics"></div>
+
+        <div style="margin-top:2rem; display:flex; flex-wrap:wrap; gap:0.85rem;">
+          <a class="btn btn--gold" href="index.html#contact">
+            <span data-lang="ar">سجّل في الدفعة القادمة لكورس الإلكترونيات</span>
+            <span data-lang="en">Enroll in the Next Electronics Cohort</span>
+          </a>
+          <a class="btn btn--ghost" href="https://youtube.com/c/ahmedsamra1" target="_blank" rel="noopener noreferrer">
+            <span data-lang="ar">المزيد على قناة يوتيوب الرسمية</span>
+            <span data-lang="en">More on Official YouTube</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 ahmedsamra.com — <span data-lang="ar">المهندس أحمد سمرة</span><span data-lang="en">Eng. Ahmed Samra</span></span>
+        <a href="index.html" style="color:var(--gold-bright);">
+          <span data-lang="ar">العودة للصفحة الرئيسية</span>
+          <span data-lang="en">Back to Home</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="mobile-drawer" class="mobile-drawer" closedby="any" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <strong id="drawer-title" style="color:var(--gold-bright);">
+        <span data-lang="ar">القائمة</span><span data-lang="en">Menu</span>
+      </strong>
+      <form method="dialog"><button type="submit" class="modal-close-btn" aria-label="Close">✕</button></form>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html"><span data-lang="ar">الرئيسية</span><span data-lang="en">Home</span></a></li>
+      <li><a href="practical-electronics.html" aria-current="page"><span data-lang="ar">كورس الإلكترونيات العملية</span><span data-lang="en">Practical Electronics</span></a></li>
+      <li><a href="mobile-maintenance.html"><span data-lang="ar">دبلومة صيانة الموبايل</span><span data-lang="en">Mobile Maintenance</span></a></li>
+      <li><a href="kids-programming.html"><span data-lang="ar">كورس المخترع الصغير</span><span data-lang="en">Kids & Robotics</span></a></li>
+      <li><a href="index.html#graduate-testimonials"><span data-lang="ar">آراء الخريجين</span><span data-lang="en">Testimonials</span></a></li>
+      <li><a href="index.html#contact"><span data-lang="ar">طلب استشارة أو حجز</span><span data-lang="en">Book / Consult</span></a></li>
+    </ul>
+  </dialog>
+
+  <dialog id="video-modal" class="media-modal" closedby="any" aria-labelledby="video-modal-title">
+    <div class="modal-header">
+      <h2 id="video-modal-title">Video</h2>
+      <form method="dialog"><button type="submit" class="modal-close-btn" aria-label="Close video">✕</button></form>
+    </div>
+    <div id="video-modal-frame" class="modal-video-frame"></div>
+  </dialog>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
