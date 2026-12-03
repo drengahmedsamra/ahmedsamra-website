@@ -11,9 +11,8 @@ export const SITE_CONFIG = {
   },
   domain: 'https://ahmedsamra.com',
   email: 'admin@ahmedsamra.com',
-  formEmailTarget: 'drahmedsamra@gmail.com',
-  // Optional: paste your free Web3Forms access key from https://web3forms.com to enable silent inbox delivery alongside instant WhatsApp opening.
-  web3formsAccessKey: '',
+  formEmailTarget: 'admin@ahmedsamra.com',
+  web3formsAccessKey: 'd2928d2c-3ed0-409d-ac8e-1c420eb05f88',
   phoneDisplay: '01007031009',
   phoneIntl: '+201007031009',
   whatsappNumber: '201007031009',

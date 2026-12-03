@@ -398,33 +398,6 @@ const setupConsultationForm = () => {
 
     if (submitBtn) submitBtn.disabled = true;
 
-    // Optional silent email delivery via Web3Forms if access key is set
-    let emailDelivered = false;
-    if (SITE_CONFIG.web3formsAccessKey) {
-      try {
-        const payload = new FormData();
-        payload.append('access_key', SITE_CONFIG.web3formsAccessKey);
-        payload.append('subject', `New Consultation / Training Request - ${fullName}`);
-        payload.append('from_name', 'ahmedsamra.com');
-        payload.append('to', SITE_CONFIG.formEmailTarget);
-        payload.append('name', fullName);
-        payload.append('phone', phone);
-        payload.append('email', email || 'Not provided');
-        payload.append('service', service);
-        payload.append('format', format);
-        payload.append('message', details);
-
-        const res = await fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          body: payload
-        });
-        const json = await res.json();
-        emailDelivered = Boolean(json.success);
-      } catch {
-        emailDelivered = false;
-      }
-    }
-
     const waLines =
       currentLang === 'ar'
         ? [
@@ -451,18 +424,55 @@ const setupConsultationForm = () => {
     const waUrl = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(
       waLines.join('\n')
     )}`;
+
+    // Open WhatsApp synchronously inside the user gesture so Safari/iOS never blocks it
     window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+    // Silent email delivery via Web3Forms with keepalive so it completes reliably
+    let emailDelivered = false;
+    if (SITE_CONFIG.web3formsAccessKey) {
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          keepalive: true,
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify({
+            access_key: SITE_CONFIG.web3formsAccessKey,
+            subject: `طلب استشارة / تدريب جديد - ${fullName}`,
+            from_name: 'ahmedsamra.com',
+            replyto: email || undefined,
+            name: fullName,
+            phone,
+            email: email || 'Not provided',
+            service,
+            format,
+            message: details
+          })
+        });
+        const json = await res.json();
+        emailDelivered = Boolean(json.success);
+      } catch {
+        emailDelivered = false;
+      }
+    }
 
     if (statusBox) {
       statusBox.className = 'form-status is-visible form-status--ok';
       statusBox.innerHTML =
         currentLang === 'ar'
-          ? `تم تجهيز طلبك وفتح محادثة واتساب مباشرة مع المهندس أحمد سمرة (${SITE_CONFIG.phoneDisplay})${
-              emailDelivered ? ' وإرسال نسخة للبريد الإلكتروني.' : '.'
-            } <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; color:inherit;">اضغط هنا إذا لم يفتح واتساب تلقائياً</a>.`
-          : `Your request has been formatted and WhatsApp has opened (${SITE_CONFIG.phoneDisplay})${
-              emailDelivered ? ' with a copy emailed.' : '.'
-            } <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; color:inherit;">Click here if WhatsApp did not open</a>.`;
+          ? `${
+              emailDelivered
+                ? 'تم إرسال طلبك بنجاح إلى البريد الإلكتروني وتجهيز محادثة واتساب مباشرة مع المهندس أحمد سمرة'
+                : 'تم تجهيز طلبك وفتح محادثة واتساب مباشرة مع المهندس أحمد سمرة'
+            } (${SITE_CONFIG.phoneDisplay}). <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; color:inherit;">اضغط هنا لفتح واتساب</a>.`
+          : `${
+              emailDelivered
+                ? 'Your inquiry was emailed successfully and formatted for WhatsApp'
+                : 'Your request has been formatted for WhatsApp'
+            } (${SITE_CONFIG.phoneDisplay}). <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline; color:inherit;">Open WhatsApp</a>.`;
     }
 
     form.reset();
