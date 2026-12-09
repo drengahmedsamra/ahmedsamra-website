@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="assets/images/samra-lab-1280.webp" fetchpriority="high" type="image/webp">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-6">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-7">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -176,69 +176,42 @@
   </header>
 
   <main id="main-content">
-    <!-- 1. EXECUTIVE HERO (DEEP NAVY) -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-layout">
-          <div>
-            <span class="eyebrow">
-              <span data-lang="ar">+15 سنة خبرة في التعليم التقني والتدريب العملي</span>
-              <span data-lang="en">15+ Years in Practical Tech Education</span>
-            </span>
+    <!-- 1. EXECUTIVE COMPACT OVERLAY HERO (DEEP NAVY) -->
+    <section class="hero hero--overlay">
+      <img
+        class="hero-bg-img"
+        src="assets/images/samra-lab-1280.webp"
+        srcset="assets/images/samra-lab-768.webp 768w, assets/images/samra-lab-1280.webp 1280w"
+        sizes="100vw"
+        alt="المهندس أحمد سمرة أثناء التدريب العملي في معمل الإلكترونيات"
+        width="1280"
+        height="720"
+        fetchpriority="high"
+        loading="eager"
+      >
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-overlay-content">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span data-lang="ar">+15 سنة خبرة • +10,000 خريج</span>
+            <span data-lang="en">15+ Years • 10,000+ Graduates</span>
+          </span>
 
-            <h1 class="hero-title">
-              <span data-lang="ar">المهندس <span class="accent-gold">أحمد سمرة</span></span>
-              <span data-lang="en">Eng. <span class="accent-gold">Ahmed Samra</span></span>
-            </h1>
+          <h1 class="hero-title">
+            <span data-lang="ar">المهندس <span class="accent-gold">أحمد سمرة</span></span>
+            <span data-lang="en">Eng. <span class="accent-gold">Ahmed Samra</span></span>
+          </h1>
 
-            <p class="hero-subtitle">
-              <span data-lang="ar">مهندس اتصالات | محاضر وخبير تدريب في الإلكترونيات والتكنولوجيا | رائد في التدريب العملي</span>
-              <span data-lang="en">Telecommunications Engineer | Practical Electronics & Embedded Systems Lecturer</span>
-            </p>
+          <p class="hero-subtitle">
+            <span data-lang="ar">مهندس اتصالات وخبير التدريب العملي في الإلكترونيات والتكنولوجيا</span>
+            <span data-lang="en">Telecom Engineer & Practical Electronics Training Expert</span>
+          </p>
 
-            <p class="hero-desc">
-              <span data-lang="ar">نحوّل المعرفة النظرية إلى مهارات عملية حقيقية عبر التطبيق والمشروعات الفعلية، لتأهيل المهندسين والفنيين والأطفال لسوق العمل والابتكار.</span>
-              <span data-lang="en">Transforming theory into hands-on mastery through real hardware labs and projects for engineers, technicians, and young innovators.</span>
-            </p>
-
-            <div class="hero-actions">
-              <a class="btn btn--gold" href="#contact">
-                <span data-lang="ar">اطلب استشارة أو برنامج تدريبي</span>
-                <span data-lang="en">Request Consultation / Training</span>
-              </a>
-              <a class="btn btn--outline-dark" href="#videos">
-                <span data-lang="ar">شاهد مكتبة الفيديوهات (18 درساً)</span>
-                <span data-lang="en">Watch Video Library (18 Lessons)</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="hero-media-card">
-            <div class="hero-media-inner">
-              <img
-                src="assets/images/samra-lab-1280.webp"
-                srcset="assets/images/samra-lab-768.webp 768w, assets/images/samra-lab-1280.webp 1280w"
-                sizes="(max-width: 920px) 100vw, 46vw"
-                alt="المهندس أحمد سمرة أثناء التدريب العملي في معمل الإلكترونيات"
-                width="1280"
-                height="720"
-                fetchpriority="high"
-                loading="eager"
-              >
-              <div class="hero-float-badge">
-                <span class="pulse-dot" aria-hidden="true"></span>
-                <div>
-                  <strong style="display:block; font-size:0.9rem;">
-                    <span data-lang="ar">+10,000 خريج ومتدرب</span>
-                    <span data-lang="en">10,000+ Trained Graduates</span>
-                  </strong>
-                  <span style="font-size:0.78rem; color:var(--text-on-dark-muted);">
-                    <span data-lang="ar">تدريب عملي 100% — GSM Academy</span>
-                    <span data-lang="en">100% Hands-On — GSM Academy</span>
-                  </span>
-                </div>
-              </div>
-            </div>
+          <div class="hero-actions">
+            <a class="btn btn--gold btn--sm" href="#contact">
+              <span data-lang="ar">اطلب استشارة أو برنامج تدريبي</span>
+              <span data-lang="en">Request Consultation / Training</span>
+            </a>
           </div>
         </div>
 
@@ -246,29 +219,29 @@
           <div class="stat-card">
             <div class="stat-value">+15</div>
             <div class="stat-label">
-              <span data-lang="ar">سنة خبرة عملية</span>
-              <span data-lang="en">Years of Experience</span>
+              <span data-lang="ar">سنة خبرة</span>
+              <span data-lang="en">Years Experience</span>
             </div>
           </div>
           <div class="stat-card">
             <div class="stat-value">+10,000</div>
             <div class="stat-label">
-              <span data-lang="ar">خريج في مصر والخارج</span>
-              <span data-lang="en">Graduates Trained</span>
+              <span data-lang="ar">خريج</span>
+              <span data-lang="en">Graduates</span>
             </div>
           </div>
           <div class="stat-card">
             <div class="stat-value">4</div>
             <div class="stat-label">
-              <span data-lang="ar">مسارات تدريبية متخصصة</span>
-              <span data-lang="en">Specialized Tracks</span>
+              <span data-lang="ar">مسارات عملية</span>
+              <span data-lang="en">Core Tracks</span>
             </div>
           </div>
           <div class="stat-card">
             <div class="stat-value">18+</div>
             <div class="stat-label">
-              <span data-lang="ar">فيديو شرح وتجارب خريجين</span>
-              <span data-lang="en">Lessons & Testimonials</span>
+              <span data-lang="ar">فيديو شرح</span>
+              <span data-lang="en">Video Lessons</span>
             </div>
           </div>
         </div>
