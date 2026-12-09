@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="assets/images/samra-lab-1280.webp" fetchpriority="high" type="image/webp">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-4">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-5">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -365,7 +365,18 @@
           </p>
         </div>
 
-        <div class="grid-2">
+        <div class="slider-header">
+          <span style="color:var(--ink-secondary); font-size:0.92rem;">
+            <span data-lang="ar">اسحب بالعرض أو استخدم الأسهم لاستعراض المسارات الأربعة</span>
+            <span data-lang="en">Slide or use arrows to browse all 4 training tracks</span>
+          </span>
+          <div class="slider-controls">
+            <button type="button" class="slider-btn" data-slider-prev="slider-specialties" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button type="button" class="slider-btn" data-slider-next="slider-specialties" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+
+        <div id="slider-specialties" class="slider-track">
           <!-- 1. Practical Electronics -->
           <article class="card">
             <div>
@@ -581,7 +592,18 @@
           </h2>
         </div>
 
-        <div class="grid-3">
+        <div class="slider-header">
+          <span style="color:var(--ink-secondary); font-size:0.92rem;">
+            <span data-lang="ar">تخريج الدفعات، التقديم التلفزيوني، والرياضة</span>
+            <span data-lang="en">Graduations, TV broadcasting, and Zamalek tennis</span>
+          </span>
+          <div class="slider-controls mobile-only-controls">
+            <button type="button" class="slider-btn" data-slider-prev="slider-beyond" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button type="button" class="slider-btn" data-slider-next="slider-beyond" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+
+        <div id="slider-beyond" class="slider-track">
           <article class="card">
             <div>
               <div class="media-card-img">
@@ -700,11 +722,17 @@
         </div>
 
         <div class="card">
-          <h3 class="card-title" style="margin-bottom:0.85rem;">
-            <span data-lang="ar">فروع التدريب المعتمدة وأونلاين</span>
-            <span data-lang="en">Training Branches & Live Online</span>
-          </h3>
-          <div class="branches-grid" data-branches-grid></div>
+          <div class="slider-header" style="margin-bottom:0.85rem;">
+            <h3 class="card-title" style="margin:0;">
+              <span data-lang="ar">فروع التدريب المعتمدة وأونلاين</span>
+              <span data-lang="en">Training Branches & Live Online</span>
+            </h3>
+            <div class="slider-controls">
+              <button type="button" class="slider-btn" data-slider-prev="slider-branches" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button type="button" class="slider-btn" data-slider-next="slider-branches" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </div>
+          <div id="slider-branches" class="slider-track slider-track--branches" data-branches-grid></div>
         </div>
       </div>
     </section>
