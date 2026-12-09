@@ -778,13 +778,16 @@ dialog.mobile-drawer::backdrop {
 /* About Split */
 .about-grid {
   display: grid;
-  grid-template-columns: 0.78fr 1.22fr;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
   gap: clamp(1.8rem, 4vw, 3.25rem);
   align-items: center;
 }
+.about-grid > * {
+  min-width: 0;
+}
 @media (max-width: 880px) {
   .about-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -860,7 +863,16 @@ dialog.mobile-drawer::backdrop {
 }
 @media (max-width: 620px) {
   .about-highlights {
-    grid-template-columns: 1fr;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 74%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem;
+  }
+  .about-highlights > * {
+    scroll-snap-align: start;
   }
 }
 
@@ -892,13 +904,16 @@ dialog.mobile-drawer::backdrop {
 /* GSM Academy & Branches */
 .academy-banner {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: 2rem;
   align-items: start;
 }
+.academy-banner > * {
+  min-width: 0;
+}
 @media (max-width: 880px) {
   .academy-banner {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1522,12 +1537,24 @@ html[dir="rtl"] .slider-btn svg {
   justify-content: space-between;
 }
 
+.slider-track--branches {
+  grid-auto-columns: calc((100% - 0.85rem) / 2);
+  gap: 0.85rem;
+}
+
 .slider-track--photos {
   grid-auto-columns: calc((100% - 3rem) / 4);
   gap: 1rem;
 }
 
+.mobile-only-controls {
+  display: none;
+}
+
 @media (max-width: 980px) {
+  .mobile-only-controls {
+    display: inline-flex;
+  }
   .slider-track,
   .slider-track--specialties {
     grid-auto-columns: calc((100% - 1.35rem) / 2);
@@ -1541,6 +1568,9 @@ html[dir="rtl"] .slider-btn svg {
   .slider-track,
   .slider-track--specialties {
     grid-auto-columns: 86%;
+  }
+  .slider-track--branches {
+    grid-auto-columns: 78%;
   }
   .slider-track--photos {
     grid-auto-columns: 74%;
