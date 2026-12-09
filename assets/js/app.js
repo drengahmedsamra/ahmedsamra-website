@@ -5,7 +5,7 @@ import {
   GRADUATION_GALLERY,
   ACADEMY_BRANCHES,
   UI_TRANSLATIONS
-} from './site-data.js?v=20261203-2';
+} from './site-data.js?v=20261210-1';
 
 const LANG_STORAGE_KEY = 'samra_lang';
 
@@ -131,6 +131,7 @@ const renderDynamicSections = () => {
   });
 
   document.querySelectorAll('[data-reviews-grid]').forEach((container) => {
+    if (container.children.length > 0) return;
     container.innerHTML = WRITTEN_REVIEWS.map((r) => {
       const name = currentLang === 'ar' ? r.nameAr : r.nameEn;
       const role = currentLang === 'ar' ? r.roleAr : r.roleEn;
