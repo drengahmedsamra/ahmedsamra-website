@@ -245,15 +245,22 @@ const setupModals = () => {
       const videoId = videoBtn.dataset.videoId;
       const title = videoBtn.dataset.videoTitle || '';
       videoTitleEl.textContent = title;
-      videoFrame.innerHTML = `
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0"
-          title="${escapeHtml(title)}"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-        ></iframe>
-      `;
-      videoModal.showModal();
+      videoFrame.innerHTML = '';
+      if (typeof videoModal.showModal === 'function') {
+        videoModal.showModal();
+      }
+      requestAnimationFrame(() => {
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?playsinline=1&rel=0`;
+        iframe.title = title;
+        iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+        iframe.setAttribute(
+          'allow',
+          'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+        );
+        iframe.allowFullscreen = true;
+        videoFrame.replaceChildren(iframe);
+      });
       return;
     }
 
