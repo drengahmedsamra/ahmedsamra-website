@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="assets/images/samra-lab-1280.webp" fetchpriority="high" type="image/webp">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-8">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-9">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -266,11 +266,7 @@
           </p>
         </div>
 
-        <div class="slider-header">
-          <span style="color:var(--ink-secondary); font-size:0.92rem;">
-            <span data-lang="ar">اسحب بالعرض أو استخدم الأسهم لاستعراض المسارات الأربعة</span>
-            <span data-lang="en">Slide or use arrows to browse all 4 training tracks</span>
-          </span>
+        <div class="slider-header slider-header--end">
           <div class="slider-controls">
             <button type="button" class="slider-btn" data-slider-prev="slider-specialties" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             <button type="button" class="slider-btn" data-slider-next="slider-specialties" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -460,25 +456,23 @@
     <!-- 4. INTERACTIVE VIDEO LIBRARY HUB (EXECUTIVE NAVY) -->
     <section id="videos" class="section section--navy deferred-section">
       <div class="container">
-        <div class="slider-header" style="margin-bottom:1.5rem;">
-          <div>
-            <span class="eyebrow eyebrow--cyan">
-              <span data-lang="ar">مكتبة الفيديوهات الرسمية — YouTube</span>
-              <span data-lang="en">Official YouTube Video Library</span>
-            </span>
-            <h2 class="section-title" style="margin-bottom:0.35rem;">
-              <span data-lang="ar">شاهد الشروحات <span class="accent-gold">وتجارب الخريجين</span></span>
-              <span data-lang="en">Watch Practical Lessons & <span class="accent-gold">Alumni Stories</span></span>
-            </h2>
-          </div>
-          <a class="btn btn--outline-dark btn--sm" href="https://youtube.com/c/ahmedsamra1" target="_blank" rel="noopener noreferrer">
-            <span data-lang="ar">القناة الرسمية على يوتيوب</span>
-            <span data-lang="en">YouTube Channel</span>
-          </a>
+        <div style="margin-bottom:1.25rem;">
+          <span class="eyebrow eyebrow--cyan">
+            <span data-lang="ar">مكتبة الفيديوهات الرسمية — YouTube</span>
+            <span data-lang="en">Official YouTube Video Library</span>
+          </span>
+          <h2 class="section-title" style="margin-bottom:0.35rem;">
+            <span data-lang="ar">شاهد الشروحات <span class="accent-gold">وتجارب الخريجين</span></span>
+            <span data-lang="en">Watch Practical Lessons & <span class="accent-gold">Alumni Stories</span></span>
+          </h2>
         </div>
 
         <div class="tab-bar" role="tablist" aria-label="Video Categories">
-          <button type="button" class="tab-btn" role="tab" aria-selected="true" data-video-tab="electronics">
+          <button type="button" class="tab-btn" role="tab" aria-selected="true" data-video-tab="testimonials">
+            <span data-lang="ar">آراء الخريجين (5)</span>
+            <span data-lang="en">Graduate Testimonials (5)</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-video-tab="electronics">
             <span data-lang="ar">كورس الإلكترونيات العملية (9)</span>
             <span data-lang="en">Practical Electronics (9)</span>
           </button>
@@ -486,19 +480,22 @@
             <span data-lang="ar">كورس صيانة الموبايل (4)</span>
             <span data-lang="en">Mobile Maintenance (4)</span>
           </button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-video-tab="testimonials">
-            <span data-lang="ar">آراء الخريجين (5)</span>
-            <span data-lang="en">Graduate Testimonials (5)</span>
-          </button>
         </div>
 
-        <!-- Panel 1: Electronics -->
-        <div class="tab-panel" data-video-panel="electronics">
-          <div class="slider-header">
-            <span style="color:var(--text-on-dark-muted); font-size:0.92rem;">
-              <span data-lang="ar">اسحب بالعرض أو استخدم الأسهم لاستعراض الدروس التسعة</span>
-              <span data-lang="en">Slide or use arrows to browse all 9 lessons</span>
-            </span>
+        <!-- Panel 1: Video Testimonials -->
+        <div class="tab-panel" data-video-panel="testimonials">
+          <div class="slider-header slider-header--end">
+            <div class="slider-controls">
+              <button type="button" class="slider-btn" data-slider-prev="slider-testimonials" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button type="button" class="slider-btn" data-slider-next="slider-testimonials" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </div>
+          <div id="slider-testimonials" class="slider-track" data-video-grid="testimonials"></div>
+        </div>
+
+        <!-- Panel 2: Electronics -->
+        <div class="tab-panel" data-video-panel="electronics" hidden>
+          <div class="slider-header slider-header--end">
             <div class="slider-controls">
               <button type="button" class="slider-btn" data-slider-prev="slider-electronics" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
               <button type="button" class="slider-btn" data-slider-next="slider-electronics" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -507,34 +504,15 @@
           <div id="slider-electronics" class="slider-track" data-video-grid="electronics"></div>
         </div>
 
-        <!-- Panel 2: Mobile -->
+        <!-- Panel 3: Mobile -->
         <div class="tab-panel" data-video-panel="mobile" hidden>
-          <div class="slider-header">
-            <span style="color:var(--text-on-dark-muted); font-size:0.92rem;">
-              <span data-lang="ar">شروحات الأجهزة وبوردة الموبايل والقياس العملي</span>
-              <span data-lang="en">Mobile repair tools, motherboard ICs, and diagnostics</span>
-            </span>
+          <div class="slider-header slider-header--end">
             <div class="slider-controls">
               <button type="button" class="slider-btn" data-slider-prev="slider-mobile" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
               <button type="button" class="slider-btn" data-slider-next="slider-mobile" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             </div>
           </div>
           <div id="slider-mobile" class="slider-track" data-video-grid="mobile"></div>
-        </div>
-
-        <!-- Panel 3: Video Testimonials -->
-        <div class="tab-panel" data-video-panel="testimonials" hidden>
-          <div class="slider-header">
-            <span style="color:var(--text-on-dark-muted); font-size:0.92rem;">
-              <span data-lang="ar">تجارب حقيقية موثقة لخريجي برامج GSM Academy</span>
-              <span data-lang="en">Real graduate stories from GSM Academy programs</span>
-            </span>
-            <div class="slider-controls">
-              <button type="button" class="slider-btn" data-slider-prev="slider-testimonials" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-              <button type="button" class="slider-btn" data-slider-next="slider-testimonials" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            </div>
-          </div>
-          <div id="slider-testimonials" class="slider-track" data-video-grid="testimonials"></div>
         </div>
       </div>
     </section>
@@ -553,11 +531,7 @@
           </h2>
         </div>
 
-        <div class="slider-header">
-          <span style="color:var(--ink-secondary); font-size:0.92rem;">
-            <span data-lang="ar">تخريج الدفعات، التقديم التلفزيوني، والرياضة</span>
-            <span data-lang="en">Graduations, TV broadcasting, and Zamalek tennis</span>
-          </span>
+        <div class="slider-header slider-header--end">
           <div class="slider-controls mobile-only-controls">
             <button type="button" class="slider-btn" data-slider-prev="slider-beyond" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             <button type="button" class="slider-btn" data-slider-next="slider-beyond" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>

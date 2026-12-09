@@ -1309,6 +1309,9 @@ html[dir="ltr"] .about-overlay-scrim {
   gap: 0.85rem;
   margin-bottom: 1rem;
 }
+.slider-header--end {
+  justify-content: flex-end;
+}
 .slider-controls {
   display: inline-flex;
   align-items: center;
