@@ -10,8 +10,8 @@ export const SITE_CONFIG = {
     en: 'Eng. Ahmed Samra'
   },
   domain: 'https://ahmedsamra.com',
-  email: 'admin@ahmedsamra.com',
-  formEmailTarget: 'admin@ahmedsamra.com',
+  email: 'contact@ahmedsamra.com',
+  formEmailTarget: 'contact@ahmedsamra.com',
   web3formsAccessKey: 'd2928d2c-3ed0-409d-ac8e-1c420eb05f88',
   phoneDisplay: '01007031009',
   phoneIntl: '+201007031009',

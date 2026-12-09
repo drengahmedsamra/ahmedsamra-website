@@ -563,6 +563,30 @@ const setupExpandToggles = () => {
   });
 };
 
+const setupVideoTabs = () => {
+  document.addEventListener('click', (e) => {
+    const tab = e.target.closest('[data-video-tab]');
+    if (!tab) return;
+
+    const targetKey = tab.dataset.videoTab;
+    const tablist = tab.closest('[role="tablist"]');
+    if (tablist) {
+      tablist.querySelectorAll('[data-video-tab]').forEach((btn) => {
+        btn.setAttribute('aria-selected', String(btn === tab));
+      });
+    }
+
+    document.querySelectorAll('[data-video-panel]').forEach((panel) => {
+      const match = panel.dataset.videoPanel === targetKey;
+      panel.hidden = !match;
+      if (match) {
+        const track = panel.querySelector('.slider-track');
+        if (track) track.scrollLeft = 0;
+      }
+    });
+  });
+};
+
 document.addEventListener('DOMContentLoaded', () => {
   applyDocumentLang(currentLang);
 
@@ -576,5 +600,6 @@ document.addEventListener('DOMContentLoaded', () => {
   setupModals();
   setupSliders();
   setupExpandToggles();
+  setupVideoTabs();
   setupConsultationForm();
 });
