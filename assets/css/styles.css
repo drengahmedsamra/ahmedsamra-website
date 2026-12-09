@@ -593,14 +593,14 @@ html[dir="ltr"] .hero-scrim {
 
 @media (max-width: 760px) {
   .hero--overlay {
-    padding-block: 6rem 1.25rem;
+    padding-block: 8rem 1.25rem;
   }
   .hero-bg-img {
-    object-position: 36% 12%;
+    object-position: 36% 8%;
   }
   .hero-scrim,
   html[dir="ltr"] .hero-scrim {
-    background: linear-gradient(180deg, rgba(6, 14, 32, 0.28) 0%, rgba(6, 14, 32, 0.72) 45%, rgba(6, 14, 32, 0.95) 100%);
+    background: linear-gradient(180deg, rgba(6, 14, 32, 0.22) 0%, rgba(6, 14, 32, 0.72) 48%, rgba(6, 14, 32, 0.95) 100%);
   }
 }
 
@@ -702,8 +702,110 @@ html[dir="ltr"] .hero-scrim {
   gap: clamp(2rem, 4.5vw, 3.5rem);
   align-items: center;
 }
-.about-grid > * {
-  min-width: 0;
+/* About Overlay Card (Matches Hero Aesthetic) */
+.about-overlay-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  background:
+    radial-gradient(circle at 20% 35%, rgba(212, 175, 55, 0.2), rgba(56, 189, 248, 0.1) 44%, transparent 74%),
+    linear-gradient(160deg, #0e1e40 0%, #071126 100%);
+  box-shadow: var(--shadow-dark);
+  color: var(--text-on-dark);
+  padding: clamp(1.75rem, 3.8vw, 3rem);
+}
+
+.about-overlay-img {
+  position: absolute;
+  inset-inline-end: clamp(0.5rem, 2.5vw, 2rem);
+  bottom: 0;
+  height: 96%;
+  width: auto;
+  max-width: 44%;
+  object-fit: contain;
+  object-position: center bottom;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.about-overlay-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to left, rgba(7, 17, 38, 0.94) 0%, rgba(7, 17, 38, 0.78) 56%, rgba(7, 17, 38, 0.18) 100%);
+  pointer-events: none;
+}
+html[dir="ltr"] .about-overlay-scrim {
+  background: linear-gradient(to right, rgba(7, 17, 38, 0.94) 0%, rgba(7, 17, 38, 0.78) 56%, rgba(7, 17, 38, 0.18) 100%);
+}
+
+.about-overlay-content {
+  position: relative;
+  z-index: 2;
+  max-width: 660px;
+}
+
+.about-overlay-card .eyebrow {
+  background: rgba(212, 175, 55, 0.14);
+  border-color: rgba(212, 175, 55, 0.35);
+  color: var(--gold-bright);
+}
+.about-overlay-card .section-title {
+  color: #ffffff;
+}
+.about-overlay-card .accent-gold {
+  color: var(--gold-bright);
+}
+.about-overlay-card .card-text {
+  color: var(--text-on-dark-muted);
+}
+.about-overlay-card .about-pill-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+.about-overlay-card .about-pill-card strong {
+  color: var(--gold-bright);
+}
+.about-overlay-card .about-pill-card span {
+  color: var(--text-on-dark-muted);
+}
+.about-overlay-card .vision-box {
+  background: rgba(212, 175, 55, 0.12);
+  backdrop-filter: blur(8px);
+  border-inline-start: 4px solid var(--gold-bright);
+  border-top-color: rgba(212, 175, 55, 0.32);
+  border-bottom-color: rgba(212, 175, 55, 0.32);
+  border-inline-end-color: rgba(212, 175, 55, 0.32);
+}
+.about-overlay-card .vision-box strong {
+  color: var(--gold-bright) !important;
+}
+.about-overlay-card .vision-box p {
+  color: #ffffff !important;
+}
+
+@media (max-width: 860px) {
+  .about-overlay-card {
+    padding: 11.5rem 1.25rem 1.4rem;
+  }
+  .about-overlay-img {
+    inset-inline: 0;
+    top: 0.75rem;
+    bottom: auto;
+    width: 100%;
+    max-width: none;
+    height: 295px;
+    object-position: center top;
+  }
+  .about-overlay-scrim,
+  html[dir="ltr"] .about-overlay-scrim {
+    background: linear-gradient(180deg, rgba(7, 17, 38, 0.06) 0%, rgba(7, 17, 38, 0.72) 45%, rgba(7, 17, 38, 0.96) 100%);
+  }
+  .about-overlay-content {
+    max-width: none;
+  }
 }
 @media (max-width: 880px) {
   .about-grid {

@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="assets/images/samra-lab-1280.webp" fetchpriority="high" type="image/webp">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-7">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261209-8">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -248,80 +248,8 @@
       </div>
     </section>
 
-    <!-- 2. ABOUT & VISION (CRISP PURE WHITE) -->
-    <section id="about" class="section section--white">
-      <div class="container about-grid">
-        <div class="portrait-frame">
-          <img
-            src="assets/images/samra-portrait.webp?v=4"
-            alt="صورة شخصية رسمية للمهندس أحمد سمرة"
-            width="820"
-            height="848"
-            loading="lazy"
-          >
-          <div class="portrait-caption-bar">
-            <div>
-              <strong style="display:block; font-size:0.9rem;">
-                <span data-lang="ar">المهندس أحمد سمرة</span>
-                <span data-lang="en">Eng. Ahmed Samra</span>
-              </strong>
-              <span style="font-size:0.78rem; color:var(--gold-bright); font-weight:700;">
-                <span data-lang="ar">مهندس اتصالات • محاضر إلكترونيات</span>
-                <span data-lang="en">Telecom Eng. • Electronics Lecturer</span>
-              </span>
-            </div>
-            <span class="eyebrow" style="font-size:0.74rem; padding:0.2rem 0.65rem; color:var(--gold-bright);">+15 Yrs</span>
-          </div>
-        </div>
-
-        <div>
-          <span class="eyebrow eyebrow--cyan">
-            <span data-lang="ar">من أنا والرؤية</span>
-            <span data-lang="en">Biography & Vision</span>
-          </span>
-          <h2 class="section-title">
-            <span data-lang="ar">من المعرفة النظرية إلى <span class="accent-gold">المهارة العملية الحقيقية</span></span>
-            <span data-lang="en">From Theory to <span class="accent-gold">Real-World Mastery</span></span>
-          </h2>
-
-          <p class="card-text" data-lang="ar" style="font-size:1.05rem;">
-            مهندس اتصالات ومحاضر متخصص في الإلكترونيات العملية و<strong>Embedded Systems</strong>، أصمّم وأقدّم مناهج تطبيقية لمختلف الفئات — من المهندسين والفنيين وحتى الأطفال والنشء — بالتعاون مع الأكاديميات والكليات والمؤسسات التعليمية داخل مصر وخارجها.
-          </p>
-          <p class="card-text" data-lang="en" style="font-size:1.05rem;">
-            A Telecommunications Engineer and practical electronics & <strong>Embedded Systems</strong> lecturer. I design and deliver hands-on curricula for engineers, technicians, and youth across academies and universities in Egypt and abroad.
-          </p>
-
-          <div class="about-highlights">
-            <div class="about-pill-card">
-              <strong><span data-lang="ar">التطبيق أولاً</span><span data-lang="en">Practice First</span></strong>
-              <span><span data-lang="ar">فهم الدوائر عملياً من أول محاضرة</span><span data-lang="en">Hands-on circuits from Day 1</span></span>
-            </div>
-            <div class="about-pill-card">
-              <strong><span data-lang="ar">تصميم المناهج</span><span data-lang="en">Curriculum Design</span></strong>
-              <span><span data-lang="ar">محتوى تدريبي من الصفر للاحتراف</span><span data-lang="en">Zero-to-pro technical programs</span></span>
-            </div>
-            <div class="about-pill-card">
-              <strong><span data-lang="ar">+10,000 خريج</span><span data-lang="en">10,000+ Alumni</span></strong>
-              <span><span data-lang="ar">مصر والوطن العربي وأونلاين</span><span data-lang="en">Egypt, MENA & online</span></span>
-            </div>
-          </div>
-
-          <div class="vision-box">
-            <strong style="display:block; color:var(--gold-deep); margin-bottom:0.3rem;">
-              <span data-lang="ar">الرسالة</span>
-              <span data-lang="en">Mission</span>
-            </strong>
-            <p style="margin:0; color:var(--navy-deep); font-weight:700;">
-              <span data-lang="ar">«هدفي تحويل المعرفة إلى مهارة، والمهارة إلى إنجاز حقيقي في سوق العمل.»</span>
-              <span data-lang="en">“My mission is to transform knowledge into skill, and skill into tangible career achievement.”</span>
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. 4 CORE SPECIALTIES (SOFT PEARL — ZERO CLUTTER!) -->
-    <section id="specialties" class="section section--soft">
+    <!-- 2. 4 CORE SPECIALTIES (CRISP PURE WHITE — SEPARATES HERO & BIO PHOTOS) -->
+    <section id="specialties" class="section section--white">
       <div class="container">
         <div class="section-head section-head--center">
           <span class="eyebrow">
@@ -465,6 +393,66 @@
               <span data-lang="en">Program & Parent Reviews</span>
             </a>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT & VISION (SOFT PEARL SECTION WITH PORTRAIT OVERLAY CARD) -->
+    <section id="about" class="section section--soft">
+      <div class="container">
+        <div class="about-overlay-card">
+          <img
+            class="about-overlay-img"
+            src="assets/images/samra-portrait.webp?v=4"
+            alt="صورة شخصية رسمية للمهندس أحمد سمرة"
+            width="820"
+            height="848"
+            loading="lazy"
+          >
+          <div class="about-overlay-scrim" aria-hidden="true"></div>
+          <div class="about-overlay-content">
+            <span class="eyebrow">
+              <span data-lang="ar">من أنا والرؤية</span>
+              <span data-lang="en">Biography & Vision</span>
+            </span>
+            <h2 class="section-title">
+              <span data-lang="ar">من المعرفة النظرية إلى <span class="accent-gold">المهارة العملية الحقيقية</span></span>
+              <span data-lang="en">From Theory to <span class="accent-gold">Real-World Mastery</span></span>
+            </h2>
+
+            <p class="card-text" data-lang="ar" style="font-size:1.02rem;">
+              مهندس اتصالات ومحاضر متخصص في الإلكترونيات العملية و<strong>Embedded Systems</strong>، أصمّم وأقدّم مناهج تطبيقية للمهندسين والفنيين والنشء بالتعاون مع الأكاديميات والكليات في مصر وخارجها.
+            </p>
+            <p class="card-text" data-lang="en" style="font-size:1.02rem;">
+              Telecommunications Engineer and practical electronics & <strong>Embedded Systems</strong> lecturer delivering hands-on curricula across academies and universities in Egypt and abroad.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-pill-card">
+                <strong><span data-lang="ar">التطبيق أولاً</span><span data-lang="en">Practice First</span></strong>
+                <span><span data-lang="ar">دوائر عملية من أول يوم</span><span data-lang="en">Hands-on circuits Day 1</span></span>
+              </div>
+              <div class="about-pill-card">
+                <strong><span data-lang="ar">تصميم المناهج</span><span data-lang="en">Curriculum Design</span></strong>
+                <span><span data-lang="ar">من الصفر حتى الاحتراف</span><span data-lang="en">Zero-to-pro programs</span></span>
+              </div>
+              <div class="about-pill-card">
+                <strong><span data-lang="ar">+10,000 خريج</span><span data-lang="en">10,000+ Alumni</span></strong>
+                <span><span data-lang="ar">مصر والخارج وأونلاين</span><span data-lang="en">Egypt, MENA & online</span></span>
+              </div>
+            </div>
+
+            <div class="vision-box">
+              <strong style="display:block; color:var(--gold-bright); margin-bottom:0.25rem;">
+                <span data-lang="ar">الرسالة</span>
+                <span data-lang="en">Mission</span>
+              </strong>
+              <p style="margin:0; color:#ffffff; font-weight:700;">
+                <span data-lang="ar">«هدفي تحويل المعرفة إلى مهارة، والمهارة إلى إنجاز حقيقي في سوق العمل.»</span>
+                <span data-lang="en">“My mission is to transform knowledge into skill, and skill into tangible career achievement.”</span>
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
