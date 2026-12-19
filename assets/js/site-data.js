@@ -194,8 +194,8 @@ export const VIDEOS = {
 
 export const WRITTEN_REVIEWS = [
   {
-    nameAr: 'م. حسام البدري',
-    nameEn: 'Eng. Hossam El-Badry',
+    nameAr: 'م. حسام مصطفي',
+    nameEn: 'Eng. Hossam Mostafa',
     roleAr: 'خريج كورس الإلكترونيات العملية',
     roleEn: 'Practical Electronics Graduate',
     quoteAr: 'أقوى كورس إلكترونيات في مصر بدون مبالغة، المهندس أحمد سمرة بيشرح طريقة عمل العناصر الإلكترونية والترانزستور والموسفيت بأسلوب عملي عمري ما فهمته كده في الكلية.',
